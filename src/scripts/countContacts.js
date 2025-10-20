@@ -1,3 +1,8 @@
-export const countContacts = async () => {};
+import { readContacts } from '../utils/readContacts.js';
 
-console.log(await countContacts());
+async function countContacts() {
+  const contacts = await readContacts();
+  console.log(`📇 Кількість контактів: ${contacts.length}`);
+}
+
+countContacts();
